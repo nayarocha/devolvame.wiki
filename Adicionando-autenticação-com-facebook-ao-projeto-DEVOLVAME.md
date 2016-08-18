@@ -35,10 +35,9 @@ Passo 6: Se tudo ta dando bom, bora simbora continuar, porque jaja vai chegar o 
 Para o **facebookConnect**, nosso template será o seguinte:
 
 <form action="/connect/facebook" method="POST">
-    <input type="hidden" name="scope" value="user_posts" />
-    <div class="formInfo">
-        <p>Clique no botão para se conectar autenticar-se com sua conta do Facebook!!!</p>
-    </div>
+    
+       <p>Clique no botão para se conectar autenticar-se com sua conta do Facebook!!!</p>
+    
         <p><button type="submit">Entrar com o Facebook</button></p>
 </form>
 
