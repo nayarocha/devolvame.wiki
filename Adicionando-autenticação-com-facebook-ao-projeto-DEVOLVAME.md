@@ -30,4 +30,26 @@ Passo 5: Bora criar o template **Hello.xhtml**
          th:src="'http://graph.facebook.com/'+ ${userID} + '/picture'"/>  
     <span th:text="${facebookProfile.name}">You only live once</span>
 
+Passo 6: Se tudo ta dando bom, bora simbora continuar, porque jaja vai chegar o gran finale. Conhece doido! Let's Go fazer o resto dos template: **facebookConnect** e **facebookConnected** ... 
+
+Para o **facebookConnect**, nosso template será o seguinte:
+<html>
+	<head>
+		<title>Hello Facebook</title>
+	</head>
+	<body>
+		<h3>Connect to Facebook</h3>
+
+		<form action="/connect/facebook" method="POST">
+			<input type="hidden" name="scope" value="user_posts" />
+			<div class="formInfo">
+				<p>You aren't connected to Facebook yet. Click the button to connect this application with your Facebook account.</p>
+			</div>
+			<p><button type="submit">Connect to Facebook</button></p>
+		</form>
+	</body>
+</html>
+
+
+
 
