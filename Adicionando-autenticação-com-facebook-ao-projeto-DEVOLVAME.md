@@ -32,14 +32,13 @@ Passo 5: Bora criar o template **Hello.xhtml**
 
 Passo 6: Se tudo ta dando bom, bora simbora continuar, porque jaja vai chegar o gran finale. Conhece doido! Let's Go fazer o resto dos template: **facebookConnect** e **facebookConnected** ... 
 
-Para o **facebookConnect**, nosso template será o seguinte:
+Para o **facebookConnect**, nosso template será um botão:
 
-<form action="/connect/facebook" method="POST">
     
        <p>Clique no botão para se conectar autenticar-se com sua conta do Facebook!!!</p>
     
-        <p><button type="submit">Entrar com o Facebook</button></p>
-</>
+       <p><button type="submit">Entrar com o Facebook</button></p>
+
 
 Agora só faltou um detalhe, esqueci de falar para adicionar as dependências que iremos utilizar ao **pom.xml** ... então fica ai o esquema: 
 
