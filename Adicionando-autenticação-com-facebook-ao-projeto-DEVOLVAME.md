@@ -33,23 +33,19 @@ Passo 5: Bora criar o template **Hello.xhtml**
 Passo 6: Se tudo ta dando bom, bora simbora continuar, porque jaja vai chegar o gran finale. Conhece doido! Let's Go fazer o resto dos template: **facebookConnect** e **facebookConnected** ... 
 
 Para o **facebookConnect**, nosso template será o seguinte:
-<html>
-	<head>
-		<title>Hello Facebook</title>
-	</head>
-	<body>
-		<h3>Connect to Facebook</h3>
 
-		<form action="/connect/facebook" method="POST">
-			<input type="hidden" name="scope" value="user_posts" />
-			<div class="formInfo">
-				<p>You aren't connected to Facebook yet. Click the button to connect this application with your Facebook account.</p>
-			</div>
-			<p><button type="submit">Connect to Facebook</button></p>
-		</form>
-	</body>
-</html>
+e ... para o **facebookConnected**, será este: 
 
+Agora só faltou um detalhe, esqueci de falar para adicionar as dependências que iremos utilizar ao **pom.xml** ... então fica ai o esquema: 
 
+Passo 7: 
 
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-thymeleaf</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.springframework.social</groupId>
+            <artifactId>spring-social-facebook</artifactId>
+        </dependency>
 
