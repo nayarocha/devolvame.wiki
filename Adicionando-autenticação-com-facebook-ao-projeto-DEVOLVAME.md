@@ -39,7 +39,7 @@ Para o **facebookConnect**, nosso template será um botão, para realizarmos a a
     
        <p><button type="submit">Entrar com o Facebook</button></p>
 
-Para o **facebookConnected**, faremos o seguinte: 
+Para o **facebookConnected**, faremos o seguinte redirecionamento: 
        
        <p>Você está conectado com sua conta do FACEBOOK! </p>
     
