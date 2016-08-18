@@ -34,7 +34,23 @@ Passo 6: Se tudo ta dando bom, bora simbora continuar, porque jaja vai chegar o 
 
 Para o **facebookConnect**, nosso template será o seguinte:
 
-![](http://ap.imagensbrasil.org/image/gJ5ZVs)
+<html>
+    <head>
+        <title>Hello Facebook</title>
+    </head>
+    <body>
+        <h3>Connect to Facebook</h3>
+
+<form action="/connect/facebook" method="POST">
+    <input type="hidden" name="scope" value="user_posts" />
+    <div class="formInfo">
+        <p>Clique no botão para se conectar autenticar-se com sua conta do Facebook!!!</p>
+    </div>
+        <p><button type="submit">Entrar com o Facebook</button></p>
+</form>
+    </body>
+</html>
+
 Agora só faltou um detalhe, esqueci de falar para adicionar as dependências que iremos utilizar ao **pom.xml** ... então fica ai o esquema: 
 
 Passo 7: 
