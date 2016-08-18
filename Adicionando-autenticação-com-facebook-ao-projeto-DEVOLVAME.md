@@ -49,3 +49,9 @@ Passo 7:
             <artifactId>spring-social-facebook</artifactId>
         </dependency>
 
+uhuuull, agora é só compilar o projeto e soltar o dedo no PLAY!!! Mão pra cima |o/ e reza pra da bom!
+
+
+SHOWKIROW é isso ai!!! 
+
+ 
