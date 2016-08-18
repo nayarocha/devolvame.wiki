@@ -34,13 +34,6 @@ Passo 6: Se tudo ta dando bom, bora simbora continuar, porque jaja vai chegar o 
 
 Para o **facebookConnect**, nosso template será o seguinte:
 
-<html>
-    <head>
-        <title>Hello Facebook</title>
-    </head>
-    <body>
-        <h3>Connect to Facebook</h3>
-
 <form action="/connect/facebook" method="POST">
     <input type="hidden" name="scope" value="user_posts" />
     <div class="formInfo">
@@ -48,8 +41,6 @@ Para o **facebookConnect**, nosso template será o seguinte:
     </div>
         <p><button type="submit">Entrar com o Facebook</button></p>
 </form>
-    </body>
-</html>
 
 Agora só faltou um detalhe, esqueci de falar para adicionar as dependências que iremos utilizar ao **pom.xml** ... então fica ai o esquema: 
 
