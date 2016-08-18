@@ -19,8 +19,6 @@ Passo 3: **application.properties**, adicione ao seu projeto o seguinte:
 
 Passo 4: Bora agora criar o nosso controle bonitão para o nosso projeto, vamos chama-lo de **HelloController**: 
 
-public class HelloController {
-
     private Facebook facebook;
 	private ConnectionRepository connectionRepository;
 
