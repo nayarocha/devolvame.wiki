@@ -19,6 +19,46 @@ Passo 3: **application.properties**, adicione ao seu projeto o seguinte:
 
 Passo 4: Bora agora criar o nosso controle bonitão para o nosso projeto, vamos chama-lo de **HelloController**: 
 
+package hello;
+
+import javax.inject.Inject;
+
+import org.springframework.social.connect.ConnectionRepository;
+import org.springframework.social.facebook.api.Facebook;
+import org.springframework.social.facebook.api.PagedList;
+import org.springframework.social.facebook.api.Post;
+import org.springframework.stereotype.Controller;
+import org.springframework.ui.Model;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RequestMethod;
+
+@Controller
+@RequestMapping("/")
+public class HelloController {
+
+    private Facebook facebook;
+	private ConnectionRepository connectionRepository;
+
+    @Inject
+    public HelloController(Facebook facebook, ConnectionRepository connectionRepository) {
+        this.facebook = facebook;
+		this.connectionRepository = connectionRepository;
+    }
+
+    @RequestMapping(method=RequestMethod.GET)
+    public String helloFacebook(Model model) {
+        if (connectionRepository.findPrimaryConnection(Facebook.class) == null) {
+            return "redirect:/connect/facebook";
+        }
+
+        model.addAttribute("facebookProfile", facebook.userOperations().getUserProfile());
+        PagedList<Post> feed = facebook.feedOperations().getFeed();
+        model.addAttribute("feed", feed);
+        return "hello";
+    }
+
+}
+
 ![](https://photos-4.dropbox.com/t/2/AACdCoLtReMskgrQeiU38CwiZy05rjOxnplf1B7zfqa_xQ/12/497795889/png/32x32/1/_/1/2/Screenshot%202016-08-18%2018.20.47.png/EOyamIUEGLFDIAIoAg/nFXTbSXQUqIIZgRgNyafw37bSWSdID_ap3VQFeFOlWA?size=2048x1536&size_mode=3)
 
 Se deu tudo certo ... ### SHOWKIROW!!! TUDO SHOW!
