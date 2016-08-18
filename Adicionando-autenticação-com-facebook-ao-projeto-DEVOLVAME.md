@@ -34,9 +34,7 @@ Passo 6: Se tudo ta dando bom, bora simbora continuar, porque jaja vai chegar o 
 
 Para o **facebookConnect**, nosso template será o seguinte:
 
-![](https://www.dropbox.com/s/n5i5q5idfgz6rfr/Screenshot%202016-08-18%2018.49.10.png?dl=0)
-e ... para o **facebookConnected**, será este: 
-
+![](http://ap.imagensbrasil.org/image/gJ5ZVs)
 Agora só faltou um detalhe, esqueci de falar para adicionar as dependências que iremos utilizar ao **pom.xml** ... então fica ai o esquema: 
 
 Passo 7: 
