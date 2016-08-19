@@ -19,25 +19,7 @@ Passo 3: **application.properties**, adicione ao seu projeto o seguinte:
 
 Passo 4: Bora agora criar o nosso controle bonitão para o nosso projeto, vamos chama-lo de **HelloController**: 
 
-    private Facebook facebook;
-	private ConnectionRepository connectionRepository;
-
-    @Inject
-    public HelloController(Facebook facebook, ConnectionRepository connectionRepository) {
-        this.facebook = facebook;
-		this.connectionRepository = connectionRepository;
-    }
-
-    @RequestMapping(method=RequestMethod.GET)
-    public String helloFacebook(Model model) {
-        if (connectionRepository.findPrimaryConnection(Facebook.class) == null) {
-            return "redirect:/connect/facebook";
-        }
-
-        model.addAttribute("facebookProfile", facebook.userOperations().getUserProfile());
-        model.addAttribute("userID", facebook.userOperations().getUserProfile().getId());        
-        return "hello";
-    }
+![](http://pedrox.pe.hu/controller.png)
 
 Se deu tudo certo ... ### SHOWKIROW!!! TUDO SHOW!
 
