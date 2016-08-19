@@ -35,9 +35,7 @@ Para o **facebookConnect**, nosso template será um botão, para realizarmos a a
 
 Para o **facebookConnected**, faremos o seguinte redirecionamento: 
        
-       <p>Você está conectado com sua conta do FACEBOOK! </p>
-    
-       <p>Clique <a href="/">aqui</a> para ver seus dados. </p>
+![](http://pedrox.pe.hu/connected.png)
 
 Agora só faltou um detalhe, esqueci de falar para adicionar as dependências que iremos utilizar ao **pom.xml** ... então fica ai o esquema: 
 
