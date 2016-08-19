@@ -1,1 +1,1 @@
-![Exibindo nome do usuário](https://drive.google.com/file/d/0B_pv16X_nv_1aFVNN1FUel9sWkU/view)
+![Exibindo nome do usuário](https://lh6.googleusercontent.com/cshuYCOaLOHqaapYFmehwTBGBtHffyKmgcsWqpFpEykIMF2RtpSbCasv3wM1APHhl9DmJXeOGuFkOVM=w1319-h673)
