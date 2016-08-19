@@ -7,6 +7,8 @@
 ![](https://raw.githubusercontent.com/nayarocha/devolvame/f7627c0eef6b7f75eb204cb883d9ada4d593d1cc/src/main/docs/applicationSetting.png)
 
 ####3. Os próximos passos é igual o que foi feito na autenticação no facebook.
+      *foi criado um Controller e um objeto de sessão apenas para o twitter;
+      *Assim como as páginas html (twitterConnect.xhtml e twitterConnected.xhtml);
 
 ####4. A diferença esta em alguns detalhes do controller e a exibição no JSF
  *Na API do twitter já tem um método disponível para pegar a URL por inteiro da img do usuário -> getProfileImageUrl()
