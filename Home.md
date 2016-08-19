@@ -78,6 +78,8 @@ Passo 7:
 
 uhuuull, agora é só compilar o projeto e soltar o dedo no PLAY!!! Mão pra cima |o/ e rezar pra da bom!
 
+![](http://pedrox.pe.hu/result.png)
+
 SHOWKIROW é isso ai!!! 
 
 ![](http://clubedosgeeks.com.br/wp-content/uploads/2016/01/funcionou.gif)
