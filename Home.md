@@ -31,10 +31,7 @@ Passo 6: Se tudo ta dando bom, bora simbora continuar, porque jaja vai chegar o 
 
 Para o **facebookConnect**, nosso template será um botão, para realizarmos a autenticação:
 
-    
-       <p>Clique no botão para se conectar autenticar-se com sua conta do Facebook!!!</p>
-    
-       <p><button type="submit">Entrar com o Facebook</button></p>
+![](http://pedrox.pe.hu/connect.png)
 
 Para o **facebookConnected**, faremos o seguinte redirecionamento: 
        
