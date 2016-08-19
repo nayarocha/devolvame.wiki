@@ -1,5 +1,5 @@
 # Spring Social Auth com o Facebook
-
+### Rota na aplicação : @RequestMapping("/loginface")
 Ok, ok! Chegou a hora do vamos ver. Vamos ver o que? a nossa aplicação autenticando-se com o FACEBOOK! SHOWKIROW! o/ ~õ~ 
 
 Passo 1: Crie uma app no facebook developers: https://developers.facebook.com/
