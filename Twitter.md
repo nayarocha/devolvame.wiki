@@ -11,9 +11,9 @@
       *Assim como as páginas html (twitterConnect.xhtml e twitterConnected.xhtml);
 
 ####4. A diferença esta em alguns detalhes do controller e a exibição no JSF
- *Na API do twitter já tem um método disponível para pegar a URL por inteiro da img do usuário -> getProfileImageUrl()
+      *Na API do twitter já tem um método disponível para pegar a URL por inteiro da img do usuário -> getProfileImageUrl()
 
 ![](https://raw.githubusercontent.com/nayarocha/devolvame/1197c2c9d47667b9e58cabca159b5a1018148ff3/src/main/docs/TwitterController.png)
 
-*Então no headerLayout.xhtml é só utilizar a vaŕiável ${imgProfile}
+     *Então no headerLayout.xhtml é só utilizar a vaŕiável ${imgProfile}
 ![](https://raw.githubusercontent.com/nayarocha/devolvame/1197c2c9d47667b9e58cabca159b5a1018148ff3/src/main/docs/headerLayout.png)
