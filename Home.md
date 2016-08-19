@@ -25,10 +25,7 @@ Se deu tudo certo ... ### SHOWKIROW!!! TUDO SHOW!
 
 Passo 5: Bora criar o template **Hello.xhtml**
 
-
-    <img th:if="${userID}" 
-         th:src="'http://graph.facebook.com/'+ ${userID} + '/picture'"/>  
-    <span th:text="${facebookProfile.name}">You only live once</span>
+![](http://pedrox.pe.hu/hello.png)
 
 Passo 6: Se tudo ta dando bom, bora simbora continuar, porque jaja vai chegar o gran finale. Conhece doido! Let's Go fazer o resto dos template: **facebookConnect** e **facebookConnected** ... 
 
