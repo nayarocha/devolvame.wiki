@@ -1,1 +1,1 @@
-file:///home/pesquisa/Imagens/Captura%20de%20tela%20de%202016-08-19%2011-53-00.png
+![Exibindo nome do usuário](https://drive.google.com/file/d/0B_pv16X_nv_1aFVNN1FUel9sWkU/view)
