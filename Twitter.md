@@ -19,3 +19,5 @@
 
      *Então no headerLayout.xhtml é só utilizar a vaŕiável ${imgProfile}
 ![](https://raw.githubusercontent.com/nayarocha/devolvame/1197c2c9d47667b9e58cabca159b5a1018148ff3/src/main/docs/headerLayout.png)
+
+![](https://raw.githubusercontent.com/nayarocha/devolvame/f7627c0eef6b7f75eb204cb883d9ada4d593d1cc/src/main/docs/loginTwiiter.png)
